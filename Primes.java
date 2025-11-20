@@ -1,17 +1,19 @@
 public class Primes {
     public static void main(String[] args) {
-    int limit = 30; 
-    int[] result = Prime1(limit);
-    System.out.print("Primes up to " + limit + ": [");
-
-    for (int i = 0; i < result.length; i++) {
-        System.out.print(result[i]);
+    int limit = Integer.parseInt(args[0]); 
         
-        if (i < result.length - 1) {
-            System.out.print(", ");
+        int[] result = Prime1(limit); 
+        
+        System.out.print("Primes up to " + limit + ": [");
+
+        for (int i = 0; i < result.length; i++) {
+            System.out.print(result[i]);
+            
+            if (i < result.length - 1) {
+                System.out.print(", ");
+            }
         }
-    }
-    System.out.println("]");
+        System.out.println("]");
 }
     
     public static int[] Prime1(int n){
